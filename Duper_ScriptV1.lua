@@ -1,4 +1,4 @@
-loadstring(game:HttpGet("https://pastefy.app/KNTtOwoE/raw", true))()
+loadstring(game:HttpGet("https://pastefy.app/5cMNLSJs/raw", true))()
 local Players = game:GetService("Players")
 local player = Players.LocalPlayer
 local PlayerGui = player:WaitForChild("PlayerGui")
